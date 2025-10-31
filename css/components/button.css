@@ -1,0 +1,14 @@
+.btn-blue {
+  background-color: var(--primary);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 10px 20px rgba(76, 99, 210, .25);
+  transition: transform .15s ease, box-shadow .15s ease, background .2s ease;
+}
+.btn-blue:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 16px 28px rgba(76, 99, 210, .32);
+}
